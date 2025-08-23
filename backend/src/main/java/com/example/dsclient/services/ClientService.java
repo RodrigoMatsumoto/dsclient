@@ -4,6 +4,7 @@ import com.example.dsclient.dtos.ClientDTO;
 import com.example.dsclient.entities.Client;
 import com.example.dsclient.repositories.ClientRepository;
 import com.example.dsclient.services.exceptions.ResourceNotFoundException;
+import jakarta.persistence.EntityNotFoundException;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Service;
@@ -47,6 +48,21 @@ public class ClientService {
     return new ClientDTO(entity);
   }
   
+  @Transactional
+  public ClientDTO update(Long id, ClientDTO dto) {
+    try {
+      Client entity = repository.getReferenceById(id);
+      
+      copyDtoToEntity(dto, entity);
+      
+      entity = repository.save(entity);
+      
+      return new ClientDTO(entity);
+    } catch (EntityNotFoundException e) {
+      throw new ResourceNotFoundException("Id not found " + id);
+    }
+  }
+  
   private void copyDtoToEntity(ClientDTO dto, Client entity) {
     entity.setName(dto.getName());
     entity.setCpf(dto.getCpf());
@@ -54,4 +70,5 @@ public class ClientService {
     entity.setBirthDate(dto.getBirthDate());
     entity.setChildren(dto.getChildren());
   }
+
 }

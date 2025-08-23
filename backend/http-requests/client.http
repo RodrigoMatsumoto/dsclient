@@ -23,3 +23,15 @@ Content-Type: application/json
 }
 
 ###
+
+# @name Update client by id
+PUT {{ host }}/clients/1
+Content-Type: application/json
+
+{
+  "name": "Updated Client",
+  "cpf": "12345678901",
+  "income": 6000.00,
+  "birthDate": "1990-01-01T00:00:00Z",
+  "children": 3
+}
