@@ -1,0 +1,5 @@
+# @name Get all clients (paginated)
+GET {{ host }}/clients?page=1&linesPerPage=5&direction=ASC&orderBy=name
+Content-Type: application/json
+
+###

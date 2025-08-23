@@ -1,0 +1,11 @@
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Maria Brown', '12345678901', 4000.0, '1985-12-30', 2);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Alex Green', '98765432100', 3000.0, '1990-05-15', 0);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Bob Grey', '19283746500', 2500.0, '1983-07-20', 1);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Anna White', '56473829100', 3500.0, '1992-11-10', 3);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('John Black', '10293847560', 4500.0, '1988-03-25', 0);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Laura Blue', '01928374650', 3200.0, '1995-08-05', 1);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('David Red', '56473829101', 2800.0, '1980-01-15', 2);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Sophia Yellow', '10293847561', 3700.0, '1993-06-30', 0);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('James Purple', '01928374651', 4100.0, '1987-09-12', 1);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Olivia Orange', '56473829102', 2900.0, '1991-04-18', 3);
+INSERT INTO tb_client (name, cpf, income, birth_date, children) VALUES ('Liam Pink', '10293847562', 3300.0, '1984-12-22', 0);
