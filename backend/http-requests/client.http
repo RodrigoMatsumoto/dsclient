@@ -9,3 +9,17 @@ GET {{ host }}/clients/1
 Content-Type: application/json
 
 ###
+
+# @name Create a new client
+POST {{ host }}/clients
+Content-Type: application/json
+
+{
+  "name": "New Client",
+  "cpf": "12345678901",
+  "income": 5000.00,
+  "birthDate": "1990-01-01T00:00:00Z",
+  "children": 2
+}
+
+###
