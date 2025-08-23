@@ -3,3 +3,9 @@ GET {{ host }}/clients?page=1&linesPerPage=5&direction=ASC&orderBy=name
 Content-Type: application/json
 
 ###
+
+# @name Get client by id
+GET {{ host }}/clients/1
+Content-Type: application/json
+
+###
