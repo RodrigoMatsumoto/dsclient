@@ -35,3 +35,11 @@ Content-Type: application/json
   "birthDate": "1990-01-01T00:00:00Z",
   "children": 3
 }
+
+###
+
+# @name Delete client by id
+DELETE {{ host }}/clients/1
+Content-Type: application/json
+
+###
